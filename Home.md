@@ -15,6 +15,6 @@ For more information, contact [technicalwriting@dummy.com](mailto:technicalwriti
 ### Create a link to Youtube video
 
 <div align="left">
-<a href="https://www.youtube.com/watch?v=XXX">
-<img src="https://img.youtube.com/vi/XXX/o.jpg" style="width:100%;">
+<a href="https://www.youtube.com/watch?v=RZF34wQEv0Y">
+<img src="https://img.youtube.com/vi/RZF34wQEv0Y/o.jpg" style="width:100%;">
 </div>
