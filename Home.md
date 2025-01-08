@@ -8,4 +8,4 @@ This table lists XXX.
 | Content Cell  | Content Cell  | Content Cell  
 
 ### Heading 3
-![tehnical writing](/techwriting.jpg)
+![tehnical writing](/LipingSunGH/Technical-writing-using-Github/blob/main/techwriting.jpg)
