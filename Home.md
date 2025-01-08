@@ -9,3 +9,5 @@ This table lists XXX.
 
 ### Heading 3
 ![tehnical writing](/LipingSunGH/Technical-writing-using-Github/blob/main/techwriting.jpg)
+
+For more information, contact [technicalwriting@dummy.com](mailto:technicalwriting@dummy.com)
