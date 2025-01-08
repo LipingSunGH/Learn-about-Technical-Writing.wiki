@@ -11,3 +11,10 @@ This table lists XXX.
 ![tehnical writing](/LipingSunGH/Technical-writing-using-Github/blob/main/techwriting.jpg)
 
 For more information, contact [technicalwriting@dummy.com](mailto:technicalwriting@dummy.com)
+
+### Create a link to Youtube video
+
+<div align="left">
+<a href="https://www.youtube.com/watch?XXX">
+<img src="https://img.youtube.com/vi/XXX/o.jpg" style="width:100%;">
+</div>
