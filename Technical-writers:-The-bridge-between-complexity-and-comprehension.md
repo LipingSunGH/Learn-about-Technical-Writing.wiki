@@ -17,10 +17,10 @@ For Software Development Teams:
 ## Technical writer deliverables
 A technical writer’s work takes many forms, tailored to the needs of the audience:
 
-* User Guide: Comprehensive documents explaining how to use software or systems.
-* API Documentation: Detailed instructions for developers on how to integrate and use APIs.
-* In-Software Instructions: Contextual help directly embedded within the software for on-the-spot guidance.
-* Multimedia Instruction: Videos, images, and voice instructions that explain complex concepts.
+* User guide: Comprehensive documents explaining how to use software or systems.
+* API documentation: Detailed instructions for developers on how to integrate and use APIs.
+* In-software instructions: Contextual help directly embedded within the software for on-the-spot guidance.
+* Multimedia instructions: Videos, images, and voice instructions that explain complex concepts.
 * Metadata: Structured data that aids in the organization and retrieval of documentation.
 
 ## Key Characteristics of High-Quality Documentation
