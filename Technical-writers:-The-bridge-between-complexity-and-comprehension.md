@@ -3,7 +3,7 @@ Technical writers are essential professionals who act as a bridge between comple
 ## Benefits of having technical writers
 The role of a technical writer provides value to both the customer and the software development teams:
 
-![benefits of having technical writers.png](/LipingSunGH/Learn-about-Technical-Writing/blob/main/benefits%20of%20having%20technical%20writers.png)
+<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/benefits%20of%20having%20technical%20writers.png" width="300" height="700">
 
 ## Technical writer deliverables
 A technical writer’s work takes many forms, tailored to the needs of the audience:
