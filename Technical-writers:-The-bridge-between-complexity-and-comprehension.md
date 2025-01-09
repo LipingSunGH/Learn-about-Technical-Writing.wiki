@@ -26,16 +26,17 @@ A technical writer’s work takes many forms, tailored to the needs of the audie
 ## Key Characteristics of High-Quality Documentation
 The writing process plays a crucial role in ensuring that documentation aligns with the following characteristics, which define high-quality content:
 
-* Helpful: Documentation must be relevant, addressing specific problems and use cases to guide users effectively.
-* Comprehensive: It should cover all necessary aspects of the software, maintaining consistent terminology and meeting industry standards.
-* Searchable: Well-organized content and SEO optimization help users quickly find the information they need.
-* Visual: Diagrams, screenshots, and videos enhance comprehension and engagement with complex concepts.
-* Usable: Content should be concise, organized around user workflows, and designed to provide solutions with minimal effort.
-* Reliable: It must be accurate, validated, and up-to-date to reflect the current software version.
-* Grammatically Correct: Clear, error-free language ensures readability and professionalism.
-* Translatable and Localization-Friendly: Written to support easy translation and localization, ensuring accessibility for global users.
-* Accessible: Documentation should be available online and in print, stored logically for easy access at the point of need.
-* Appropriate Tone: The tone should be direct, simple, and aligned with established writing guidelines to enhance clarity.
-* Conclusion
+* **Helpful**: Documentation must be relevant, addressing specific problems and use cases to guide users effectively.
+* **Comprehensive**: It should cover all necessary aspects of the software, maintaining consistent terminology and meeting industry standards.
+* **Searchable**: Well-organized content and SEO optimization help users quickly find the information they need.
+* **Visual**: Diagrams, screenshots, and videos enhance comprehension and engagement with complex concepts.
+* **Usable**: Content should be concise, organized around user workflows, and designed to provide solutions with minimal effort.
+* **Reliable**: It must be accurate, validated, and up-to-date to reflect the current software version.
+* **Grammatically correct**: Clear, error-free language ensures readability and professionalism.
+* **Translatable and localization-friendly**: Written to support easy translation and localization, ensuring accessibility for global users.
+* **Accessible**: Documentation should be available online and in print, stored logically for easy access at the point of need.
+* **Appropriate tone**: The tone should be direct, simple, and aligned with established writing guidelines to enhance clarity.
+
+### Conclusion
 
 The role of a technical writer is pivotal in producing documentation that is not only valuable but also aligned with user needs and development goals. By focusing on the principles of helpfulness, clarity, usability, and accuracy, technical writers contribute significantly to the overall success of software products.
