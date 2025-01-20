@@ -10,6 +10,7 @@ The work of a technical writer is far-reaching, touching every aspect of softwar
 
 ## Technical writer deliverables
 A technical writer’s work takes many forms, tailored to the needs of the audience:
+<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/docQuality.png" width="600" height="500">
 
 * User guide: Comprehensive documents explaining how to use software or systems.
 * API documentation: Detailed instructions for developers on how to integrate and use APIs.
