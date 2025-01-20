@@ -10,7 +10,6 @@ The work of a technical writer is far-reaching, touching every aspect of softwar
 
 ## Technical writer deliverables
 A technical writer’s work takes many forms, tailored to the needs of the audience:
-<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/docQuality.png" width="600" height="500">
 
 * User guide: Comprehensive documents explaining how to use software or systems.
 * API documentation: Detailed instructions for developers on how to integrate and use APIs.
@@ -20,6 +19,7 @@ A technical writer’s work takes many forms, tailored to the needs of the audie
 
 ## Key Characteristics of High-Quality Documentation
 The writing process plays a crucial role in ensuring that documentation aligns with the following characteristics, which define high-quality content:
+<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/docQuality.png" width="400" height="300">
 
 * **Helpful**: Documentation must be relevant, addressing specific problems and use cases to guide users effectively.
 * **Comprehensive**: It should cover all necessary aspects of the software, maintaining consistent terminology and meeting industry standards.
@@ -29,7 +29,7 @@ The writing process plays a crucial role in ensuring that documentation aligns w
 * **Reliable**: It must be accurate, validated, and up-to-date to reflect the current software version.
 * **Grammatically correct**: Clear, error-free language ensures readability and professionalism.
 * **Translatable and localization-friendly**: Written to support easy translation and localization, ensuring accessibility for global users.
-* **Accessible**: Documentation should be available online and in print, stored logically for easy access at the point of need.
+* **Accessible**: The accessibility here actually has two meanings. First, documentation should be available online and in print, stored logically for easy access at the point of need. Second, visual, auditory, motor, or cognitively impaired users can interact with your website or application effectively and without barriers.
 * **Appropriate tone**: The tone should be direct, simple, and aligned with established writing guidelines to enhance clarity.
 
 ### Conclusion
