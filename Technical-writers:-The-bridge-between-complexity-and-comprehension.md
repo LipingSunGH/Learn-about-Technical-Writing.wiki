@@ -19,7 +19,7 @@ A technical writer’s work takes many forms, tailored to the needs of the audie
 
 ## Key Characteristics of High-Quality Documentation
 The writing process plays a crucial role in ensuring that documentation aligns with the following characteristics, which define high-quality content:
-<be />
+<br />
 <img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/docQuality.png" width="400" height="300">
 
 * **Helpful**: Documentation must be relevant, addressing specific problems and use cases to guide users effectively.
