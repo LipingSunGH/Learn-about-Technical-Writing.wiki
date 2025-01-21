@@ -1,4 +1,4 @@
-Technical writers are essential professionals who act as a bridge between complex software systems and the users who need to understand them. Their primary task is to transfer information effectively across various media to ensure comprehension by the intended audience. Technical writers research, write, and present information in a variety of forms, including electronic, printed, audio-visual, and touch-based formats, adapting the content to the medium that best facilitates understanding.
+Technical writers are essential professionals who bridge complex software systems (business-to-business applications in particular) and the users who need to understand them. Their primary task is to transfer information effectively across various media to ensure comprehension by the intended audience. Technical writers research, write, and present information in multiple forms, including electronic, printed, audio-visual, and touch-based formats, adapting the content to the medium that best facilitates understanding.
 
 ## Benefits of having technical writers
 
@@ -11,15 +11,14 @@ The work of a technical writer is far-reaching, touching every aspect of softwar
 ## Technical writer deliverables
 A technical writer’s work takes many forms, tailored to the needs of the audience:
 
-* User guide: Comprehensive documents explaining how to use software or systems.
-* API documentation: Detailed instructions for developers on how to integrate and use APIs.
-* In-software instructions: Contextual help directly embedded within the software for on-the-spot guidance.
-* Multimedia instructions: Videos, images, and voice instructions that explain complex concepts.
+* User guide: Comprehensive documents covering the entire lifecycle of software or system usage, including release notes, installation, upgrades, integration, administration, usage, troubleshooting, and development.
+* API documentation: Detailed instructions for developers on how to integrate and use APIs to perform certain operations.
+* In-software instructions: Contextual help directly embedded within the software for on-the-spot guidance. Well-crafted UI strings can enhance user experience and significantly reduce the need for extensive documentation.
+* Multimedia instructions: Videos, images, and voice instructions that explain complex concepts. Interactive media capture attention better than text, leading to higher engagement. Also, people tend to remember information better when it's presented in multimedia formats.
 * Metadata: Structured data that aids in the organization and retrieval of documentation.
 
-## Key Characteristics of High-Quality Documentation
-The writing process plays a crucial role in ensuring that documentation aligns with the following characteristics, which define high-quality content:
-<br />
+## Key characteristics of high-quality documentation
+The following key characteristics are crucial in defining well-crafted documentation. By adhering to these principles, documentation becomes an invaluable tool that not only guides users but also enhances their overall experience with the product or system.<br />
 <img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/docQuality.png" width="400" height="300">
 
 * **Helpful**: Documentation must be relevant, addressing specific problems and use cases to guide users effectively.
@@ -30,7 +29,7 @@ The writing process plays a crucial role in ensuring that documentation aligns w
 * **Reliable**: It must be accurate, validated, and up-to-date to reflect the current software version.
 * **Grammatically correct**: Clear, error-free language ensures readability and professionalism.
 * **Translatable and localization-friendly**: Written to support easy translation and localization, ensuring accessibility for global users.
-* **Accessible**: The accessibility here actually has two meanings. First, documentation should be available online and in print, stored logically for easy access at the point of need. Second, visual, auditory, motor, or cognitively impaired users can interact with your website or application effectively and without barriers.
+* **Accessible**: Accessibility in documentation has two key aspects. First, it should be readily available both online and in print, organized logically for easy access whenever needed. Second, it should be designed to ensure that users with visual, auditory, motor, or cognitive impairments can interact with your content effectively and without barriers.
 * **Appropriate tone**: The tone should be direct, simple, and aligned with established writing guidelines to enhance clarity.
 
 ### Conclusion
