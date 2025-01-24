@@ -38,7 +38,7 @@ Consider the online documentation for SAP products. The navigation includes a to
 
 A robust search function is essential for helping users find specific information within large amounts of content. Google is my favorite example of a search system done right. With billions of web pages indexed, Google’s search algorithm helps users find exactly what they’re looking for, whether they’re searching for a product, a how-to guide, or the latest news. A well-optimized search system improves efficiency, saving users time and making their experience more enjoyable.
 
-<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/google.png" width="500" height="200">
+<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/google.png" width="500" height="150">
 
 Microsoft’s documentation features a robust search function that allows users to search for specific products and tutorials. The search bar includes auto-suggestions that help you locate more accurate keywords. Clicking Search takes you to a page with filters on the left and a search bar on the top. You can use them to continue narrowing down results.
 
