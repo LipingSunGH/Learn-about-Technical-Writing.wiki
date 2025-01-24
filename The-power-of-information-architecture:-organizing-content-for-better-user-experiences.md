@@ -46,6 +46,8 @@ Microsoft’s documentation features a robust search function that allows users 
 
 Structured documentation is the foundation of a seamless user experience. It ensures that content is organized, consistent, and accessible, empowering both users and teams to achieve their goals efficiently. Here's why it matters:
 
+<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/structuredDoc.png" width="700" height="500">
+
 * **Simplifies complex content**: Structured documentation breaks down large amounts of information into logical categories, making it easier for users to find what they need.
 
 * **Enhances user experience**: By maintaining a clear and intuitive flow, it allows users to navigate content effortlessly, reducing frustration and saving time.
