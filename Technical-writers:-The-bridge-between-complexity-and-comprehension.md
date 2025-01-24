@@ -32,6 +32,6 @@ The following key characteristics are crucial in defining well-crafted documenta
 * **Accessible**: Accessibility in documentation has two key aspects. First, it should be readily available both online and in print, organized logically for easy access whenever needed. Second, it should be designed to ensure that users with visual, auditory, motor, or cognitive impairments can interact with your content effectively and without barriers.
 * **Appropriate tone**: The tone should be direct, simple, and aligned with established writing guidelines to enhance clarity.
 
-### Conclusion
+## Conclusion
 
 The role of a technical writer is pivotal in producing documentation that is not only valuable but also aligned with user needs and development goals. By focusing on the principles of helpfulness, clarity, usability, and accuracy, technical writers contribute significantly to the overall success of software products.
