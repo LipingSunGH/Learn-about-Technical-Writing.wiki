@@ -1,20 +1,4 @@
-# Heading 1
-This topic describes how to XXX.
-## Heading 2
-This table lists XXX.
-| First Header  | Second Header | Third Header |
-| --- | --- | --- |
-| Content Cell  | Content Cell  | Content Cell  
-| Content Cell  | Content Cell  | Content Cell  
+Welcome to the Learn-About-Technical-Writing wiki!
 
-### Heading 3
-![tehnical writing](/LipingSunGH/Technical-writing-using-Github/blob/main/techwriting.jpg)
-
-For more information, contact [technicalwriting@dummy.com](mailto:technicalwriting@dummy.com)
-
-### Create a link to Youtube video
-
-<div align="left">
-<a href="https://www.youtube.com/watch?v=XXX">
-<img src="https://img.youtube.com/vi/XXX/o.jpg" style="width:100%;">
-</div>
+[01-Technical writers: The bridge between complexity and comprehension](https://github.com/LipingSunGH/Learn-about-Technical-Writing/wiki/01%E2%80%90Technical-writers:-The-bridge-between-complexity-and-comprehension)
+[02‐The power of information architecture: organizing content for better user experiences](https://github.com/LipingSunGH/Learn-about-Technical-Writing/wiki/02%E2%80%90The-power-of-information-architecture:-organizing-content-for-better-user-experiences)
