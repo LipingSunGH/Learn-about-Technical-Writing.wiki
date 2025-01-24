@@ -1,5 +1,7 @@
 Technical writers are essential professionals who bridge complex software systems (business-to-business applications in particular) and the users who need to understand them. Their primary task is to transfer information effectively across various media to ensure comprehension by the intended audience. Technical writers research, write, and present information in multiple forms, including electronic, printed, audio-visual, and touch-based formats, adapting the content to the medium that best facilitates understanding.
 
+<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/techwriting.jpg" width="500" height="350">
+
 ## Benefits of having technical writers
 
 The role of a technical writer extends far beyond just writing; they are integral to both customer satisfaction and software development success. By ensuring that users can easily understand and use the software, technical writers directly impact the product’s adoption, usability, and long-term success.
