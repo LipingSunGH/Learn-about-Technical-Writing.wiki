@@ -2,6 +2,8 @@ In today’s digital world, users interact with a vast amount of information eve
 
 When done correctly, IA guides users through a seamless journey, helping them discover what they need quickly and with minimal frustration. So why is this so important, and how does it work in real-world scenarios? Let’s dive into the essentials of IA and explore why structured documentation is so crucial for delivering great user experiences.
 
+<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/IA_Doc.png" width="600" height="500">
+
 ## What exactly is IA? 
 
 At its core, IA is about making sense of information. It’s how we categorize, label, and structure content so users can find what they need with ease. Think of it as a blueprint for content—just like how a building needs a solid foundation and layout to ensure people can move through it effectively, websites and apps need a clear structure to guide users. 
