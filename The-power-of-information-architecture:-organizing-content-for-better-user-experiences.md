@@ -25,3 +25,9 @@ In software documentation, we often use precise labels like "Getting Started," "
 This is how users move through the content. For instance, consider the Spotify app. Its navigation system is designed to let users jump between different sections—like "Home," "Browse," "Search," and "Your Library"—with ease. This fluid navigation makes it easy to explore new music, find your playlists, or discover artists, all without feeling lost. The key is that the navigation is simple, predictable, and consistent throughout the app. 
 
 Consider the online documentation for SAP products. The navigation includes a top navigation menu with clear categories for different phases of a product's lifecycle. Within each category, users can access detailed sub-sections. For example, under "Implement", you can find a product's installation guide, upgrade guide, as well as security guide. The navigation is consistent for all products, easy to follow, and ensures that users can easily dive deeper into any area they need help with.
+
+### Search system 
+
+A robust search function is essential for helping users find specific information within large amounts of content. Google is my favorite example of a search system done right. With billions of web pages indexed, Google’s search algorithm helps users find exactly what they’re looking for, whether they’re searching for a product, a how-to guide, or the latest news. A well-optimized search system improves efficiency, saving users time and making their experience more enjoyable. 
+
+Microsoft’s documentation features a robust search function that allows users to search for specific products and tutorials. The search bar includes auto-suggestions that help you locate more accurate keywords. Clicking Search takes you to a page with filters on the left and a search bar on the top. You can use them to continue narrowing down results.
