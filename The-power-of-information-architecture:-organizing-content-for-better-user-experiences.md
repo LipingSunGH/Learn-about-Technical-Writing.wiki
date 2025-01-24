@@ -22,7 +22,7 @@ A developer's API documentation often organizes content by API endpoint or funct
 
 Labels are the titles, headings, and tags used to describe content. They help users quickly understand what they’ll find if they click a link or navigate to a new page. Users go to the support website for help. A great example of effective labeling can be seen in the Apple Support website. When you visit their support page, you’ll see clear categories organized based on Apple products like "Mac," "iPad," and "iPhone." People come to Apple support to get the information they need about Apple products. These labels are not only descriptive but also aligned with the terms users are familiar with, making it easy for them to find help when they need it. 
 
-<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/apple.png" width="1000" height="100">
+[!Apple support](https://github.com/LipingSunGH/Learn-about-Technical-Writing/blob/main/apple.png)
 
 In software documentation, we often use precise labels like "Getting Started," "Release Notes," "Install," "Upgrade," "Use," "Integrate," "Administer," and "Troubleshoot" to direct users to the right type of content. For example, when setting up a new instance, users can find step-by-step guides under “Install.” To integrate the product with a third-party product, users can go to the "Integrate" section. Clear, user-friendly labeling minimizes confusion and enhances the user experience. 
 
