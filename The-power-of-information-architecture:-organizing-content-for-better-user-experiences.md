@@ -2,7 +2,7 @@ In today’s digital world, users interact with a vast amount of information eve
 
 When done correctly, IA guides users through a seamless journey, helping them discover what they need quickly and with minimal frustration. So why is this so important, and how does it work in real-world scenarios? Let’s dive into the essentials of IA and explore why structured documentation is so crucial for delivering great user experiences.
 
-<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/IA_Doc.png" width="600" height="500">
+<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/IA_Doc.png" width="600" height="450">
 
 ## What exactly is IA? 
 
@@ -29,6 +29,8 @@ In software documentation, we often use precise labels like "Getting Started," "
 ### Navigation System
 
 This is how users move through the content. For instance, consider the Spotify app. Its navigation system is designed to let users jump between different sections—like "Home," "Browse," "Search," and "Your Library"—with ease. This fluid navigation makes it easy to explore new music, find your playlists, or discover artists, all without feeling lost. The key is that the navigation is simple, predictable, and consistent throughout the app. 
+
+<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/sportify.png" width="600" height="400">
 
 Consider the online documentation for SAP products. The navigation includes a top navigation menu with clear categories for different phases of a product's lifecycle. Within each category, users can access detailed sub-sections. For example, under "Implement", you can find a product's installation guide, upgrade guide, as well as security guide. The navigation is consistent for all products, easy to follow, and ensures that users can easily dive deeper into any area they need help with.
 
